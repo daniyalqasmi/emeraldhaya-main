@@ -15,7 +15,7 @@ export const AboutPage: React.FC = () => {
             Haute Couture Heritage
           </span>
           <h1 className="font-serif text-4xl sm:text-6xl font-bold text-white leading-tight">
-            The Emerald Haya Story
+            The Emerald Haya Story.
           </h1>
           <p className="mt-4 text-sm sm:text-base text-neutral-300 font-light max-w-2xl mx-auto leading-relaxed">
             Established with uncompromising standards, Emerald Haya was conceived to unite minimalist modern elegance with the peerless precision of international haute couture.
